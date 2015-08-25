@@ -4,8 +4,7 @@ Initial thoughts on commands available
 
 **Commands**
 
-SYNC - Synchronise flickering on all strings
-RAND - Randomise flickering
-SLOW - Slow fade in & out of all strings
-MAX - Pot set at max limit, update range accordingly
+ON - Turn all LED's ON
+OFF - turn all LED's OFF
+NORMAL - normal mode of operation
 SHOW - Show main parameters
